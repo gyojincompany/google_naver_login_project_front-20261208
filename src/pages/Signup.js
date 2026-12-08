@@ -52,8 +52,8 @@ function Signup() {
             비밀번호 : <input type="password" name="password" placeholder="비밀번호" value={form.password} onChange={handleChange} /><br />
             이름 :<input type="text" name="name" placeholder="이름" value={form.name} onChange={handleChange} /><br />
             이메일 :<input type="email" name="email" placeholder="이메일" value={form.email} onChange={handleChange} /><br />
-            <button onClick={}>회원가입</button>
-            <button onClick={}>로그인 화면으로 가기</button>
+            <button onClick={handleSignup}>회원가입</button>
+            <button onClick={()=>navigate("/")}>로그인 화면으로 가기</button>
         </div>
     );
 }
