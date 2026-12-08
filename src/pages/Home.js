@@ -36,6 +36,10 @@ function Home() {
         navigate("/");
     }
 
+    if (!user) {
+        return <div>사용자 정보를 불러오는 중입니다...</div>;
+    }
+
     return (
         <div>
             <h2>로그인 성공하셨습니다.</h2>

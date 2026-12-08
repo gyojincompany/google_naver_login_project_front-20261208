@@ -19,6 +19,8 @@ function Login() {
                     password:password
                 }
             )
+
+            console.log(res.data.token);
             //로그인 성공시 백엔드에서 보내주는 토큰을 받아서 로컬스토리지에 저장
             localStorage.setItem(
                 "token", res.data.token

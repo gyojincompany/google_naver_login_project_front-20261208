@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-    baseURL: "http://192.168.0.21:8080",
+    baseURL: "http://localhost:8080",
     headers: {
         "Content-Type" : "application/json"
     }
@@ -10,7 +10,8 @@ const api = axios.create({
 //모든 요청에 JWT 자동 추가
 api.interceptors.request.use((config) => {
 
-    const token = localStorage.getItem("token");
+    const token = localStorage.getItem("token");    
+    console.log("전송할 JWT:", token);
 
     if(token) {
         config.headers.Authorization = `Bearer ${token}`;
